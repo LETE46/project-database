@@ -10,7 +10,7 @@ export const CardsItem: FC<CradsItemProps> = ({ cards }) => {
     const { name, image } = cards
     const [, setLocation] = useLocation()
 
-    const containerClass = 'flex items-center gap-3 bg-blue-100 w-60 rounded-md hover:bg-red-700 cursor-pointer p-0.5 transition ease-in-out delay-150 hover:translate-y-1 hover:scale-110 duration-300'
+    const containerClass = 'flex items-center gap-3 bg-blue-100 w-20 rounded-md hover:bg-red-700 cursor-pointer p-0.5 transition ease-in-out delay-150 hover:translate-y-1 hover:scale-110 duration-300'
 
     return (
         <div className={containerClass} onClick={() => setLocation(`//${name}`)}>

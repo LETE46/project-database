@@ -20,7 +20,7 @@ const ClanDetail = () => {
             {cards.length === 0 ? (
                 <p className="text-white text-center text-6xl">ไม่พบการ์ดของ clan นี้</p>
             ) : (
-                <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
+                <div className="flex gap-4 lg:gap-6 flex-wrap justify-center">
                     {cards.map((card, index) => (
                         <div
                             key={index}
@@ -29,16 +29,16 @@ const ClanDetail = () => {
                                     `/clan/${encodeURIComponent(decodedClanName)}/${decodeURIComponent(card.name)}`
                                 )
                             }
-                            className="cursor-pointer border-2 border-dashed border-blue-400 p-2 rounded-lg bg-gray-700 hover:bg-gray-600 transition hover:scale-105 w-fix mx-auto">
+                            className="cursor-pointer border-2 border-dashed border-blue-400 p-2 rounded-lg bg-gray-700 hover:bg-gray-600 transition hover:scale-105 w-60 mx-auto">
                             <img
                                 src={card.image}
                                 alt={card.name}
-                                className="w-80 rounded-lg mb-2"
+                                className="w-60 rounded-lg mb-2"
                                 onError={(e) => {
                                     e.currentTarget.src = 'https://via.placeholder.com/300x400?text=No+Image'
                                 }}
                             />
-                            <p className="text-center text-yellow-300 font-semibold text-sm">
+                            <p className="text-center text-yellow-300 font-semibold text-[17px] overflow-hidden whitespace-nowrap text-ellipsis">
                                 {card.name}
                             </p>
                         </div>

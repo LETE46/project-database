@@ -28,12 +28,13 @@ const CardsDetail = () => {
                 กลับ
             </button>
 
-            <div className="flex flex-col md:flex-row items-center md:items-start gap-8 bg-gray-800 p-6 rounded-xl shadow-lg">
+            <div className="flex flex-col md:flex-row items-center md:items-start gap-8 bg-gray-800 p-6 rounded-xl shadow-lg 
+                             ">
                 <div className="flex-shrink-0">
                     <img
                         src={card.image}
                         alt={card.name}
-                        className="w-80 rounded-lg mb-2"
+                        className="w-80 rounded-lg mb-2 hover:scale-105"
                         onError={(e) => {
                             e.currentTarget.src = 'https://via.placeholder.com/300x400?text=No+Image'
                         }}
@@ -46,15 +47,15 @@ const CardsDetail = () => {
                     </h1>
                     <p className="text-gray-400 italic">{card.clan}</p>
 
-                    <div className="grid grid-cols-2 gap-x-8 gap-y-2 text-lg">
-                        <p><span className="font-semibold text-bule-300"> Nation : </span> {card.nation} </p>
-                        <p><span className="font-semibold text-bule-300"> Type : </span> {card.type} </p>
-                        <p><span className="font-semibold text-bule-300"> Grade : </span> {card.grade} </p>
-                        <p><span className="font-semibold text-bule-300"> Power : </span> {card.power} </p>
-                        <p><span className="font-semibold text-bule-300"> Shield : </span> {card.shield} </p>
-                        <p><span className="font-semibold text-bule-300"> Critical : </span> {card.critical} </p>
-                        <p><span className="font-semibold text-bule-300"> Skill : </span> {card.skill} </p>
-                        <p><span className="font-semibold text-bule-300"> Gift : </span> {card.gift} </p>
+                    <div className="grid grid-cols-2 gap-x-8 gap-y-2  ">
+                        <p><span className="font-semibold text-blue-300 text-lg"> Nation : </span> {card.nation} </p>
+                        <p><span className="font-semibold text-blue-300 text-lg"> Type : </span> {card.type} </p>
+                        <p><span className="font-semibold text-blue-300 text-lg"> Grade : </span> {card.grade} </p>
+                        <p><span className="font-semibold text-blue-300 text-lg"> Power : </span> {card.power} </p>
+                        <p><span className="font-semibold text-blue-300 text-lg"> Shield : </span> {card.shield} </p>
+                        <p><span className="font-semibold text-blue-300 text-lg"> Critical : </span> {card.critical} </p>
+                        <p><span className="font-semibold text-blue-300 text-lg"> Skill : </span> {card.skill} </p>
+                        <p><span className="font-semibold text-blue-300 text-lg"> Gift : </span> {card.gift} </p>
                     </div>
 
                     <div className="bg-gray-700 rounded-lg p-4 border border-yellow-400">

@@ -26,8 +26,8 @@ export const Navbar:FC = ({ children }) => {
                                     <Link to="/clan" className='text-white hover:bg-red-800 px-3 py-2 rounded-md font-medium'>
                                         Clan
                                     </Link>
-                                    <Link to="/CCC" className='text-white hover:bg-red-800 px-3 py-2 rounded-md font-medium'>
-                                        CCC
+                                    <Link to="/About" className='text-white hover:bg-red-800 px-3 py-2 rounded-md font-medium'>
+                                        About
                                     </Link>
                                 </div>             
                             </div>
