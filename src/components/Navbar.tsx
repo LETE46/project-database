@@ -1,4 +1,4 @@
-import React, { useState, type FC } from "react";
+import { useState, type FC } from "react";
 import { Link } from 'wouter'
 
 export const Navbar:FC = ({ children }) => {
@@ -26,8 +26,8 @@ export const Navbar:FC = ({ children }) => {
                                     <Link to="/clan" className='text-white hover:bg-red-800 px-3 py-2 rounded-md font-medium'>
                                         Clan
                                     </Link>
-                                    <Link to="/About" className='text-white hover:bg-red-800 px-3 py-2 rounded-md font-medium'>
-                                        About
+                                    <Link to="/deck" className='text-white hover:bg-red-800 px-3 py-2 rounded-md font-medium'>
+                                        Deck
                                     </Link>
                                 </div>             
                             </div>
